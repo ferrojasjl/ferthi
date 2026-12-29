@@ -1,0 +1,26 @@
+{
+  "name": "Ferthi — Tu Tutor de Inglés IA",
+  "short_name": "Ferthi",
+  "description": "Aprende inglés desde básico hasta conversar con fluidez con tu tutor de IA por voz y texto. Tu meta 2027.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4EE",
+  "theme_color": "#0D6E6E",
+  "lang": "es",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
